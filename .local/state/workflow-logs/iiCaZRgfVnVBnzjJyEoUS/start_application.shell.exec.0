@@ -1,0 +1,932 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K9:43:03 AM [creator-monitor] Creator monitor started (polling every 45s)
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+9:43:05 AM [express] serving on port 5000
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:43:08 AM [creator-monitor] Checking 28 Threads + 31 X creators
+9:43:12 AM [express] GET /api/auth/user 304 in 11ms :: {"id":"55563764","email":"marco_from@yahoo.com","firstName":"Marco","lastName":"From","profileImageUrl":null,"createdAt":"2026-03-06T17:05:04.632Z","updatedAt":"2026-03-12T18:09:10.585Z"}
+9:43:12 AM [express] GET /api/twitter/status 304 in 89ms :: {"connected":true,"handle":"@liviavaleuh","name":"Livia Vale","followersCount":127}
+9:43:12 AM [express] GET /api/threads/status 304 in 117ms :: {"connected":true,"username":"liviavalecutie"}
+9:43:12 AM [express] GET /api/alerts 304 in 9ms :: [{"id":130,"userId":"55563764","creatorUsername":"totallynotadisson","platform":"threads","postId":"DVzwAxADAoO","postUrl":"https://www.threads.net/@totallynotadisson/post/DVzwAxADAoO","dismissed":false,"createdAt":"2026-03-13T09:15:14.975Z"},{"id":129,"userId":"55563764","creatorUsername":"mariedeeonline","platform":"threads","postId":"DVzfuAfoNtg","postUrl":"https://www.threads.net/@mariedeeonline/post/DVzfuAfoNtg","dismissed":false,"createdAt":"2026-03-13T09:15:14.469Z"},{"id":128,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzbohcEcLQ","postUrl":"https://www.threads.net/@sophieraiin/post/DVzbohcEcLQ","dismissed":false,"createdAt":"2026-03-13T09:15:11.262Z"},{"id":127,"userId":"55563764","creatorUsername":"melimtx","platform":"threads","postId":"DVymhZoDr-L","postUrl":"https://www.threads.net/@melimtx/post/DVymhZoDr-L","dismissed":false,"createdAt":"2026-03-13T09:15:11.182Z"},{"id":126,"userId":"55563764","creatorUsername":"zolotova._","platform":"threads","postId":"DV0Y0LwDEJJ","postUrl":"https://www.threads.net/@zolotova._/post/DV0Y0LwDEJJ","dismissed":false,"createdAt":"2026-03-13T09:15:08.298Z"},{"id":125,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzUsvTEfOA","postUrl":"https://www.threads.net/@sophieraiin/post/DVzUsvTEfOA","dismissed":false,"createdAt":"2026-03-12T22:57:47.636Z"}]
+9:43:12 AM [express] GET /api/dashboard/stats 200 in 89ms :: {"followers":127,"following":32,"tweetCount":124,"listedCount":0,"postsToday":9,"postsThisWeek":14,"repliesToday":1,"repliesThisWeek":35,"followerGrowthToday":0,"followerGrowthWeek":1,"followerHistory":[{"date":"Mar 12, 11:08 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:09 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:10 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:11 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:12 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:13 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:14 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:15 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:16 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:17 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:18 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:19 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:20 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:21 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:22 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:23 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:24 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:25 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:26 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:27 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:28 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:29 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:30 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:31 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:32 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:33 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:34 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:35 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:36 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:37 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:38 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 13, 09:15 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:16 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:17 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:18 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:19 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:20 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:21 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:22 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:23 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:24 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:25 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:26 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:27 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:28 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:29 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:30 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:31 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:32 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:33 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:34 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:35 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:36 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:37 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:38 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:39 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:40 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:41 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:42 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:43 AM","followers":127,"following":32,"tweets":124}],"postingHistory":[{"date":"Sat, Feb 28","posts":0},{"date":"Sun, Mar 1","posts":0},{"date":"Mon, Mar 2","posts":0},{"date":"Tue, Mar 3","posts":0},{"date":"Wed, Mar 4","posts":0},{"date":"Thu, Mar 5","posts":0},{"date":"Fri, Mar 6","posts":0},{"date":"Sat, Mar 7","posts":0},{"date":"Sun, Mar 8","posts":17},{"date":"Mon, Mar 9","posts":10},{"date":"Tue, Mar 10","posts":4},{"date":"Wed, Mar 11","posts":7},{"date":"Thu, Mar 12","posts":1},{"date":"Fri, Mar 13","posts":10}]}
+9:43:12 AM [express] POST /api/seed 201 in 107ms :: {"message":"Seed data created successfully"}
+9:43:12 AM [express] GET /api/activity-logs 304 in 5ms :: [{"id":27,"userId":"55563764","action":"Reply Sent","detail":"u thirsty or whattt?","time":"6:08pm","status":"success"},{"id":28,"userId":"55563764","action":"Tweet Posted","detail":"these snow pants are coming off soon... 🙅‍♀️","time":"9:39pm","status":"success"},{"id":29,"userId":"55563764","action":"Tweet Posted","detail":"zip this up or down? 🤔","time":"9:41pm","status":"success"},{"id":30,"userId":"55563764","action":"Tweet Posted","detail":"who wants to get me out of these snow pants? 🤫","time":"9:51pm","status":"success"},{"id":31,"userId":"55563764","action":"Posted to x via Aura extension","detail":"just tried on these low-rise jeans and i'm feeling like a whole different person 🤫","time":"8.3.2026, 00.40.53","status":"success"},{"id":32,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who's been sneaking into my dms at 2am 🕰️","time":"8.3.2026, 14.40.29","status":"success"},{"id":33,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"🥰...\"","time":"2026-03-08T18:03:08.729Z","status":"success"},{"id":34,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hey 😊...\"","time":"2026-03-08T18:06:11.643Z","status":"success"},{"id":35,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"heyyyyyy...\"","time":"2026-03-08T18:06:58.399Z","status":"success"},{"id":36,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hey, what's up 💙...\"","time":"2026-03-08T18:23:22.286Z","status":"success"},{"id":37,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"You're making my day with that enthusiasm 😊💕...\"","time":"2026-03-08T18:28:28.241Z","status":"success"},{"id":38,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm glad you like brunettes!...\"","time":"2026-03-08T18:29:25.499Z","status":"success"},{"id":39,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's really sweet of you to say! 😊💕...\"","time":"2026-03-08T18:33:06.289Z","status":"success"},{"id":40,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, that's really sweet of you to say!...\"","time":"2026-03-08T18:41:07.966Z","status":"success"},{"id":41,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thank you so much...\"","time":"2026-03-08T18:42:20.367Z","status":"success"},{"id":42,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, that means a lot! 😊❤️...\"","time":"2026-03-08T18:42:49.527Z","status":"success"},{"id":43,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, thank you so much, that's so sweet of you to say! 💕...\"","time":"2026-03-08T18:42:58.913Z","status":"success"},{"id":44,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you to say 💗...\"","time":"2026-03-08T18:43:32.780Z","status":"success"},{"id":45,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks babe, you're too sweet! 😊💕...\"","time":"2026-03-08T18:43:50.095Z","status":"success"},{"id":46,"userId":"55563764","action":"Posted to x via Aura extension","detail":"bent over this balcony railing and i'm thinking about you","time":"8.3.2026, 23.13.09","status":"success"},{"id":47,"userId":"55563764","action":"Threads Post Published","detail":"who's brave enough to come and let me sit on their lap?","time":"2026-03-08T23:01:26.927Z","status":"success"},{"id":48,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Face huh, you're straight to the point, I like that...\"","time":"2026-03-08T23:22:43.887Z","status":"success"},{"id":49,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hi, so are you in or out on the lap-sitting offer?...\"","time":"2026-03-08T23:24:07.473Z","status":"success"},{"id":50,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, you're making me blush! I think we could make it work, th...\"","time":"2026-03-08T23:26:38.132Z","status":"success"},{"id":51,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii, sweetheart! 🤗 ...\"","time":"2026-03-09T08:05:56.830Z","status":"success"},{"id":52,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"idk lol, just thought it'd be a cute thing to do 🤷‍♀️...\"","time":"2026-03-09T08:06:36.488Z","status":"success"},{"id":53,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, you're sweet! 😊 ...\"","time":"2026-03-09T08:07:24.495Z","status":"success"},{"id":54,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"aww, you're so sweet...\"","time":"2026-03-09T08:09:29.745Z","status":"success"},{"id":55,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's so sweet of you to offer...\"","time":"2026-03-09T08:10:33.063Z","status":"success"},{"id":56,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"❤️...\"","time":"2026-03-09T09:25:19.456Z","status":"success"},{"id":57,"userId":"55563764","action":"Threads Post Published","detail":"do you like my cardigan? or what's underneath it? 🤔","time":"2026-03-09T09:47:36.857Z","status":"success"},{"id":58,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii sweetie...\"","time":"2026-03-09T10:33:15.875Z","status":"success"},{"id":59,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, glad you like it!...\"","time":"2026-03-09T10:33:27.474Z","status":"success"},{"id":60,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you...\"","time":"2026-03-09T10:33:42.561Z","status":"success"},{"id":61,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think I can guess which one you're really talking about 😉💕...\"","time":"2026-03-10T09:33:18.585Z","status":"success"},{"id":62,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Good morning beautiful, sleep well? 😊...\"","time":"2026-03-10T09:33:31.493Z","status":"success"},{"id":63,"userId":"55563764","action":"Threads Post Published","detail":"can you handle what's underneath this red?","time":"2026-03-10T22:21:31.045Z","status":"success"},{"id":64,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Oh really, we'll see about that 😏...\"","time":"2026-03-10T22:44:29.672Z","status":"success"},{"id":65,"userId":"55563764","action":"Posted to x via Aura extension","detail":"would you take me home from this street?","time":"10.3.2026, 23.53.56","status":"success"},{"id":66,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'd love to find out if you can keep up with what's underneath, sweetheart 😉😘...\"","time":"2026-03-11T07:55:50.924Z","status":"success"},{"id":67,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Bring it on, I can take it...\"","time":"2026-03-11T07:56:05.554Z","status":"success"},{"id":68,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thanks for the love! 😊❤️...\"","time":"2026-03-11T07:56:15.305Z","status":"success"},{"id":69,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think you're looking in all the right places, though 💋...\"","time":"2026-03-11T07:57:30.482Z","status":"success"},{"id":70,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"you're making me blush, but I think you'll like what's underneath even more 😘...\"","time":"2026-03-11T07:57:52.411Z","status":"success"},{"id":71,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm doing amazingly well now that I've heard from you, handsome...\"","time":"2026-03-11T07:58:08.157Z","status":"success"},{"id":72,"userId":"55563764","action":"Threads Post Published","detail":"would you take it off me if we were alone on this beach?","time":"2026-03-11T17:21:20.056Z","status":"success"},{"id":73,"userId":"55563764","action":"Posted to x via Aura extension","detail":"do u think this bodysuit is see through enough? 🤔","time":"12.3.2026, 00.12.21","status":"success"},{"id":74,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who can handle a night in with me in this dress? 🌃","time":"13.3.2026, 00.00.09","status":"success"},{"id":75,"userId":"55563764","action":"Threads Post Published","detail":"who can handle a night in with me in this dress? 🌃","time":"2026-03-12T23:01:29.013Z","status":"success"}]
+9:43:12 AM [express] GET /api/push/vapid-key 304 in 4ms :: {"publicKey":"BL5_dOx-9Ho40ymWLL2xOGefCX9kBh8UQMfTJ71a7X8HIgT2Yk1EHCJbdXshLWf4v09WchHxwO2Sx0T00JqhR-Y"}
+9:43:12 AM [express] GET /api/twitter/status 304 in 59ms :: {"connected":true,"handle":"@liviavaleuh","name":"Livia Vale","followersCount":127}
+9:43:13 AM [express] GET /api/threads/status 304 in 95ms :: {"connected":true,"username":"liviavalecutie"}
+9:43:13 AM [express] GET /api/alerts 304 in 5ms :: [{"id":130,"userId":"55563764","creatorUsername":"totallynotadisson","platform":"threads","postId":"DVzwAxADAoO","postUrl":"https://www.threads.net/@totallynotadisson/post/DVzwAxADAoO","dismissed":false,"createdAt":"2026-03-13T09:15:14.975Z"},{"id":129,"userId":"55563764","creatorUsername":"mariedeeonline","platform":"threads","postId":"DVzfuAfoNtg","postUrl":"https://www.threads.net/@mariedeeonline/post/DVzfuAfoNtg","dismissed":false,"createdAt":"2026-03-13T09:15:14.469Z"},{"id":128,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzbohcEcLQ","postUrl":"https://www.threads.net/@sophieraiin/post/DVzbohcEcLQ","dismissed":false,"createdAt":"2026-03-13T09:15:11.262Z"},{"id":127,"userId":"55563764","creatorUsername":"melimtx","platform":"threads","postId":"DVymhZoDr-L","postUrl":"https://www.threads.net/@melimtx/post/DVymhZoDr-L","dismissed":false,"createdAt":"2026-03-13T09:15:11.182Z"},{"id":126,"userId":"55563764","creatorUsername":"zolotova._","platform":"threads","postId":"DV0Y0LwDEJJ","postUrl":"https://www.threads.net/@zolotova._/post/DV0Y0LwDEJJ","dismissed":false,"createdAt":"2026-03-13T09:15:08.298Z"},{"id":125,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzUsvTEfOA","postUrl":"https://www.threads.net/@sophieraiin/post/DVzUsvTEfOA","dismissed":false,"createdAt":"2026-03-12T22:57:47.636Z"}]
+9:43:13 AM [express] GET /api/auth/user 304 in 4ms :: {"id":"55563764","email":"marco_from@yahoo.com","firstName":"Marco","lastName":"From","profileImageUrl":null,"createdAt":"2026-03-06T17:05:04.632Z","updatedAt":"2026-03-12T18:09:10.585Z"}
+9:43:13 AM [express] GET /api/dashboard/stats 304 in 5ms :: {"followers":127,"following":32,"tweetCount":124,"listedCount":0,"postsToday":9,"postsThisWeek":14,"repliesToday":1,"repliesThisWeek":35,"followerGrowthToday":0,"followerGrowthWeek":1,"followerHistory":[{"date":"Mar 12, 11:08 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:09 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:10 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:11 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:12 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:13 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:14 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:15 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:16 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:17 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:18 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:19 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:20 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:21 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:22 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:23 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:24 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:25 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:26 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:27 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:28 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:29 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:30 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:31 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:32 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:33 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:34 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:35 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:36 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:37 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:38 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 13, 09:15 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:16 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:17 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:18 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:19 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:20 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:21 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:22 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:23 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:24 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:25 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:26 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:27 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:28 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:29 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:30 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:31 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:32 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:33 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:34 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:35 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:36 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:37 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:38 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:39 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:40 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:41 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:42 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:43 AM","followers":127,"following":32,"tweets":124}],"postingHistory":[{"date":"Sat, Feb 28","posts":0},{"date":"Sun, Mar 1","posts":0},{"date":"Mon, Mar 2","posts":0},{"date":"Tue, Mar 3","posts":0},{"date":"Wed, Mar 4","posts":0},{"date":"Thu, Mar 5","posts":0},{"date":"Fri, Mar 6","posts":0},{"date":"Sat, Mar 7","posts":0},{"date":"Sun, Mar 8","posts":17},{"date":"Mon, Mar 9","posts":10},{"date":"Tue, Mar 10","posts":4},{"date":"Wed, Mar 11","posts":7},{"date":"Thu, Mar 12","posts":1},{"date":"Fri, Mar 13","posts":10}]}
+9:43:13 AM [express] POST /api/push/subscribe 200 in 16ms :: {"success":true}
+9:43:15 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+9:43:15 AM [creator-monitor] X check: @lookitsvicky done
+9:43:17 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+9:43:17 AM [creator-monitor] X check: @hardinsenya done
+9:43:19 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+9:43:19 AM [creator-monitor] X check: @piperrockelle done
+9:43:21 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+9:43:21 AM [creator-monitor] X check: @sneesnaw done
+9:43:24 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+9:43:24 AM [creator-monitor] X check: @iggyazalea done
+9:43:26 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+9:43:26 AM [creator-monitor] X check: @breckiebaby done
+9:43:28 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+9:43:28 AM [creator-monitor] X check: @seylithhh done
+9:43:30 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+9:43:30 AM [creator-monitor] X check: @cocostarxo done
+9:43:32 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+9:43:32 AM [creator-monitor] X check: @msarielmarie done
+9:43:34 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+9:43:34 AM [creator-monitor] X check: @leah_larsh done
+9:43:36 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+9:43:36 AM [creator-monitor] X check: @corinnakopf done
+9:43:38 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+9:43:38 AM [creator-monitor] X check: @sophieraiin done
+9:43:40 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+9:43:40 AM [creator-monitor] X check: @lamegff done
+9:43:42 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+9:43:42 AM [creator-monitor] X check: @marsiebb done
+9:43:44 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+9:43:44 AM [creator-monitor] X check: @blodvyx done
+9:43:46 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+9:43:46 AM [creator-monitor] X check: @alinity done
+9:43:48 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+9:43:48 AM [creator-monitor] X check: @bellaramatv done
+9:43:48 AM [creator-monitor] Checking 0 Threads + 20 X creators
+9:43:50 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+9:43:50 AM [creator-monitor] X check: @charllparkes done
+9:43:51 AM [express] GET /api/auth/user 304 in 6ms :: {"id":"55563764","email":"marco_from@yahoo.com","firstName":"Marco","lastName":"From","profileImageUrl":null,"createdAt":"2026-03-06T17:05:04.632Z","updatedAt":"2026-03-12T18:09:10.585Z"}
+9:43:51 AM [express] GET /api/twitter/status 304 in 70ms :: {"connected":true,"handle":"@liviavaleuh","name":"Livia Vale","followersCount":127}
+9:43:51 AM [express] GET /api/threads/status 304 in 123ms :: {"connected":true,"username":"liviavalecutie"}
+9:43:51 AM [express] GET /api/alerts 304 in 8ms :: [{"id":130,"userId":"55563764","creatorUsername":"totallynotadisson","platform":"threads","postId":"DVzwAxADAoO","postUrl":"https://www.threads.net/@totallynotadisson/post/DVzwAxADAoO","dismissed":false,"createdAt":"2026-03-13T09:15:14.975Z"},{"id":129,"userId":"55563764","creatorUsername":"mariedeeonline","platform":"threads","postId":"DVzfuAfoNtg","postUrl":"https://www.threads.net/@mariedeeonline/post/DVzfuAfoNtg","dismissed":false,"createdAt":"2026-03-13T09:15:14.469Z"},{"id":128,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzbohcEcLQ","postUrl":"https://www.threads.net/@sophieraiin/post/DVzbohcEcLQ","dismissed":false,"createdAt":"2026-03-13T09:15:11.262Z"},{"id":127,"userId":"55563764","creatorUsername":"melimtx","platform":"threads","postId":"DVymhZoDr-L","postUrl":"https://www.threads.net/@melimtx/post/DVymhZoDr-L","dismissed":false,"createdAt":"2026-03-13T09:15:11.182Z"},{"id":126,"userId":"55563764","creatorUsername":"zolotova._","platform":"threads","postId":"DV0Y0LwDEJJ","postUrl":"https://www.threads.net/@zolotova._/post/DV0Y0LwDEJJ","dismissed":false,"createdAt":"2026-03-13T09:15:08.298Z"},{"id":125,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzUsvTEfOA","postUrl":"https://www.threads.net/@sophieraiin/post/DVzUsvTEfOA","dismissed":false,"createdAt":"2026-03-12T22:57:47.636Z"}]
+9:43:51 AM [express] GET /api/dashboard/stats 304 in 9ms :: {"followers":127,"following":32,"tweetCount":124,"listedCount":0,"postsToday":9,"postsThisWeek":14,"repliesToday":1,"repliesThisWeek":35,"followerGrowthToday":0,"followerGrowthWeek":1,"followerHistory":[{"date":"Mar 12, 11:08 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:09 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:10 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:11 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:12 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:13 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:14 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:15 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:16 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:17 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:18 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:19 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:20 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:21 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:22 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:23 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:24 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:25 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:26 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:27 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:28 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:29 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:30 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:31 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:32 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:33 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:34 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:35 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:36 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:37 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:38 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 13, 09:15 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:16 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:17 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:18 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:19 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:20 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:21 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:22 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:23 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:24 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:25 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:26 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:27 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:28 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:29 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:30 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:31 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:32 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:33 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:34 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:35 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:36 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:37 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:38 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:39 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:40 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:41 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:42 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:43 AM","followers":127,"following":32,"tweets":124}],"postingHistory":[{"date":"Sat, Feb 28","posts":0},{"date":"Sun, Mar 1","posts":0},{"date":"Mon, Mar 2","posts":0},{"date":"Tue, Mar 3","posts":0},{"date":"Wed, Mar 4","posts":0},{"date":"Thu, Mar 5","posts":0},{"date":"Fri, Mar 6","posts":0},{"date":"Sat, Mar 7","posts":0},{"date":"Sun, Mar 8","posts":17},{"date":"Mon, Mar 9","posts":10},{"date":"Tue, Mar 10","posts":4},{"date":"Wed, Mar 11","posts":7},{"date":"Thu, Mar 12","posts":1},{"date":"Fri, Mar 13","posts":10}]}
+9:43:51 AM [express] GET /api/activity-logs 304 in 17ms :: [{"id":27,"userId":"55563764","action":"Reply Sent","detail":"u thirsty or whattt?","time":"6:08pm","status":"success"},{"id":28,"userId":"55563764","action":"Tweet Posted","detail":"these snow pants are coming off soon... 🙅‍♀️","time":"9:39pm","status":"success"},{"id":29,"userId":"55563764","action":"Tweet Posted","detail":"zip this up or down? 🤔","time":"9:41pm","status":"success"},{"id":30,"userId":"55563764","action":"Tweet Posted","detail":"who wants to get me out of these snow pants? 🤫","time":"9:51pm","status":"success"},{"id":31,"userId":"55563764","action":"Posted to x via Aura extension","detail":"just tried on these low-rise jeans and i'm feeling like a whole different person 🤫","time":"8.3.2026, 00.40.53","status":"success"},{"id":32,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who's been sneaking into my dms at 2am 🕰️","time":"8.3.2026, 14.40.29","status":"success"},{"id":33,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"🥰...\"","time":"2026-03-08T18:03:08.729Z","status":"success"},{"id":34,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hey 😊...\"","time":"2026-03-08T18:06:11.643Z","status":"success"},{"id":35,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"heyyyyyy...\"","time":"2026-03-08T18:06:58.399Z","status":"success"},{"id":36,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hey, what's up 💙...\"","time":"2026-03-08T18:23:22.286Z","status":"success"},{"id":37,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"You're making my day with that enthusiasm 😊💕...\"","time":"2026-03-08T18:28:28.241Z","status":"success"},{"id":38,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm glad you like brunettes!...\"","time":"2026-03-08T18:29:25.499Z","status":"success"},{"id":39,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's really sweet of you to say! 😊💕...\"","time":"2026-03-08T18:33:06.289Z","status":"success"},{"id":40,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, that's really sweet of you to say!...\"","time":"2026-03-08T18:41:07.966Z","status":"success"},{"id":41,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thank you so much...\"","time":"2026-03-08T18:42:20.367Z","status":"success"},{"id":42,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, that means a lot! 😊❤️...\"","time":"2026-03-08T18:42:49.527Z","status":"success"},{"id":43,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, thank you so much, that's so sweet of you to say! 💕...\"","time":"2026-03-08T18:42:58.913Z","status":"success"},{"id":44,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you to say 💗...\"","time":"2026-03-08T18:43:32.780Z","status":"success"},{"id":45,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks babe, you're too sweet! 😊💕...\"","time":"2026-03-08T18:43:50.095Z","status":"success"},{"id":46,"userId":"55563764","action":"Posted to x via Aura extension","detail":"bent over this balcony railing and i'm thinking about you","time":"8.3.2026, 23.13.09","status":"success"},{"id":47,"userId":"55563764","action":"Threads Post Published","detail":"who's brave enough to come and let me sit on their lap?","time":"2026-03-08T23:01:26.927Z","status":"success"},{"id":48,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Face huh, you're straight to the point, I like that...\"","time":"2026-03-08T23:22:43.887Z","status":"success"},{"id":49,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hi, so are you in or out on the lap-sitting offer?...\"","time":"2026-03-08T23:24:07.473Z","status":"success"},{"id":50,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, you're making me blush! I think we could make it work, th...\"","time":"2026-03-08T23:26:38.132Z","status":"success"},{"id":51,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii, sweetheart! 🤗 ...\"","time":"2026-03-09T08:05:56.830Z","status":"success"},{"id":52,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"idk lol, just thought it'd be a cute thing to do 🤷‍♀️...\"","time":"2026-03-09T08:06:36.488Z","status":"success"},{"id":53,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, you're sweet! 😊 ...\"","time":"2026-03-09T08:07:24.495Z","status":"success"},{"id":54,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"aww, you're so sweet...\"","time":"2026-03-09T08:09:29.745Z","status":"success"},{"id":55,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's so sweet of you to offer...\"","time":"2026-03-09T08:10:33.063Z","status":"success"},{"id":56,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"❤️...\"","time":"2026-03-09T09:25:19.456Z","status":"success"},{"id":57,"userId":"55563764","action":"Threads Post Published","detail":"do you like my cardigan? or what's underneath it? 🤔","time":"2026-03-09T09:47:36.857Z","status":"success"},{"id":58,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii sweetie...\"","time":"2026-03-09T10:33:15.875Z","status":"success"},{"id":59,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, glad you like it!...\"","time":"2026-03-09T10:33:27.474Z","status":"success"},{"id":60,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you...\"","time":"2026-03-09T10:33:42.561Z","status":"success"},{"id":61,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think I can guess which one you're really talking about 😉💕...\"","time":"2026-03-10T09:33:18.585Z","status":"success"},{"id":62,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Good morning beautiful, sleep well? 😊...\"","time":"2026-03-10T09:33:31.493Z","status":"success"},{"id":63,"userId":"55563764","action":"Threads Post Published","detail":"can you handle what's underneath this red?","time":"2026-03-10T22:21:31.045Z","status":"success"},{"id":64,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Oh really, we'll see about that 😏...\"","time":"2026-03-10T22:44:29.672Z","status":"success"},{"id":65,"userId":"55563764","action":"Posted to x via Aura extension","detail":"would you take me home from this street?","time":"10.3.2026, 23.53.56","status":"success"},{"id":66,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'd love to find out if you can keep up with what's underneath, sweetheart 😉😘...\"","time":"2026-03-11T07:55:50.924Z","status":"success"},{"id":67,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Bring it on, I can take it...\"","time":"2026-03-11T07:56:05.554Z","status":"success"},{"id":68,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thanks for the love! 😊❤️...\"","time":"2026-03-11T07:56:15.305Z","status":"success"},{"id":69,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think you're looking in all the right places, though 💋...\"","time":"2026-03-11T07:57:30.482Z","status":"success"},{"id":70,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"you're making me blush, but I think you'll like what's underneath even more 😘...\"","time":"2026-03-11T07:57:52.411Z","status":"success"},{"id":71,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm doing amazingly well now that I've heard from you, handsome...\"","time":"2026-03-11T07:58:08.157Z","status":"success"},{"id":72,"userId":"55563764","action":"Threads Post Published","detail":"would you take it off me if we were alone on this beach?","time":"2026-03-11T17:21:20.056Z","status":"success"},{"id":73,"userId":"55563764","action":"Posted to x via Aura extension","detail":"do u think this bodysuit is see through enough? 🤔","time":"12.3.2026, 00.12.21","status":"success"},{"id":74,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who can handle a night in with me in this dress? 🌃","time":"13.3.2026, 00.00.09","status":"success"},{"id":75,"userId":"55563764","action":"Threads Post Published","detail":"who can handle a night in with me in this dress? 🌃","time":"2026-03-12T23:01:29.013Z","status":"success"}]
+9:43:51 AM [express] GET /api/push/vapid-key 304 in 3ms :: {"publicKey":"BL5_dOx-9Ho40ymWLL2xOGefCX9kBh8UQMfTJ71a7X8HIgT2Yk1EHCJbdXshLWf4v09WchHxwO2Sx0T00JqhR-Y"}
+9:43:51 AM [express] POST /api/seed 201 in 74ms :: {"message":"Seed data created successfully"}
+9:43:52 AM [express] POST /api/push/subscribe 200 in 10ms :: {"success":true}
+9:43:52 AM [express] GET /api/dashboard/stats 304 in 6ms :: {"followers":127,"following":32,"tweetCount":124,"listedCount":0,"postsToday":9,"postsThisWeek":14,"repliesToday":1,"repliesThisWeek":35,"followerGrowthToday":0,"followerGrowthWeek":1,"followerHistory":[{"date":"Mar 12, 11:08 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:09 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:10 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:11 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:12 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:13 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:14 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:15 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:16 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:17 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:18 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:19 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:20 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:21 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:22 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:23 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:24 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:25 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:26 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:27 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:28 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:29 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:30 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:31 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:32 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:33 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:34 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:35 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:36 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:37 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 12, 11:38 PM","followers":126,"following":32,"tweets":124},{"date":"Mar 13, 09:15 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:16 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:17 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:18 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:19 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:20 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:21 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:22 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:23 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:24 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:25 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:26 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:27 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:28 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:29 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:30 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:31 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:32 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:33 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:34 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:35 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:36 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:37 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:38 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:39 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:40 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:41 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:42 AM","followers":127,"following":32,"tweets":124},{"date":"Mar 13, 09:43 AM","followers":127,"following":32,"tweets":124}],"postingHistory":[{"date":"Sat, Feb 28","posts":0},{"date":"Sun, Mar 1","posts":0},{"date":"Mon, Mar 2","posts":0},{"date":"Tue, Mar 3","posts":0},{"date":"Wed, Mar 4","posts":0},{"date":"Thu, Mar 5","posts":0},{"date":"Fri, Mar 6","posts":0},{"date":"Sat, Mar 7","posts":0},{"date":"Sun, Mar 8","posts":17},{"date":"Mon, Mar 9","posts":10},{"date":"Tue, Mar 10","posts":4},{"date":"Wed, Mar 11","posts":7},{"date":"Thu, Mar 12","posts":1},{"date":"Fri, Mar 13","posts":10}]}
+9:43:52 AM [express] GET /api/auth/user 304 in 7ms :: {"id":"55563764","email":"marco_from@yahoo.com","firstName":"Marco","lastName":"From","profileImageUrl":null,"createdAt":"2026-03-06T17:05:04.632Z","updatedAt":"2026-03-12T18:09:10.585Z"}
+9:43:52 AM [express] GET /api/alerts 304 in 8ms :: [{"id":130,"userId":"55563764","creatorUsername":"totallynotadisson","platform":"threads","postId":"DVzwAxADAoO","postUrl":"https://www.threads.net/@totallynotadisson/post/DVzwAxADAoO","dismissed":false,"createdAt":"2026-03-13T09:15:14.975Z"},{"id":129,"userId":"55563764","creatorUsername":"mariedeeonline","platform":"threads","postId":"DVzfuAfoNtg","postUrl":"https://www.threads.net/@mariedeeonline/post/DVzfuAfoNtg","dismissed":false,"createdAt":"2026-03-13T09:15:14.469Z"},{"id":128,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzbohcEcLQ","postUrl":"https://www.threads.net/@sophieraiin/post/DVzbohcEcLQ","dismissed":false,"createdAt":"2026-03-13T09:15:11.262Z"},{"id":127,"userId":"55563764","creatorUsername":"melimtx","platform":"threads","postId":"DVymhZoDr-L","postUrl":"https://www.threads.net/@melimtx/post/DVymhZoDr-L","dismissed":false,"createdAt":"2026-03-13T09:15:11.182Z"},{"id":126,"userId":"55563764","creatorUsername":"zolotova._","platform":"threads","postId":"DV0Y0LwDEJJ","postUrl":"https://www.threads.net/@zolotova._/post/DV0Y0LwDEJJ","dismissed":false,"createdAt":"2026-03-13T09:15:08.298Z"},{"id":125,"userId":"55563764","creatorUsername":"sophieraiin","platform":"threads","postId":"DVzUsvTEfOA","postUrl":"https://www.threads.net/@sophieraiin/post/DVzUsvTEfOA","dismissed":false,"createdAt":"2026-03-12T22:57:47.636Z"}]
+9:43:52 AM [express] GET /api/twitter/status 304 in 62ms :: {"connected":true,"handle":"@liviavaleuh","name":"Livia Vale","followersCount":127}
+9:43:52 AM [express] GET /api/threads/status 304 in 109ms :: {"connected":true,"username":"liviavalecutie"}
+9:43:52 AM [express] GET /api/activity-logs 304 in 102ms :: [{"id":27,"userId":"55563764","action":"Reply Sent","detail":"u thirsty or whattt?","time":"6:08pm","status":"success"},{"id":28,"userId":"55563764","action":"Tweet Posted","detail":"these snow pants are coming off soon... 🙅‍♀️","time":"9:39pm","status":"success"},{"id":29,"userId":"55563764","action":"Tweet Posted","detail":"zip this up or down? 🤔","time":"9:41pm","status":"success"},{"id":30,"userId":"55563764","action":"Tweet Posted","detail":"who wants to get me out of these snow pants? 🤫","time":"9:51pm","status":"success"},{"id":31,"userId":"55563764","action":"Posted to x via Aura extension","detail":"just tried on these low-rise jeans and i'm feeling like a whole different person 🤫","time":"8.3.2026, 00.40.53","status":"success"},{"id":32,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who's been sneaking into my dms at 2am 🕰️","time":"8.3.2026, 14.40.29","status":"success"},{"id":33,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"🥰...\"","time":"2026-03-08T18:03:08.729Z","status":"success"},{"id":34,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hey 😊...\"","time":"2026-03-08T18:06:11.643Z","status":"success"},{"id":35,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"heyyyyyy...\"","time":"2026-03-08T18:06:58.399Z","status":"success"},{"id":36,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hey, what's up 💙...\"","time":"2026-03-08T18:23:22.286Z","status":"success"},{"id":37,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"You're making my day with that enthusiasm 😊💕...\"","time":"2026-03-08T18:28:28.241Z","status":"success"},{"id":38,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm glad you like brunettes!...\"","time":"2026-03-08T18:29:25.499Z","status":"success"},{"id":39,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's really sweet of you to say! 😊💕...\"","time":"2026-03-08T18:33:06.289Z","status":"success"},{"id":40,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, that's really sweet of you to say!...\"","time":"2026-03-08T18:41:07.966Z","status":"success"},{"id":41,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thank you so much...\"","time":"2026-03-08T18:42:20.367Z","status":"success"},{"id":42,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, that means a lot! 😊❤️...\"","time":"2026-03-08T18:42:49.527Z","status":"success"},{"id":43,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, thank you so much, that's so sweet of you to say! 💕...\"","time":"2026-03-08T18:42:58.913Z","status":"success"},{"id":44,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you to say 💗...\"","time":"2026-03-08T18:43:32.780Z","status":"success"},{"id":45,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks babe, you're too sweet! 😊💕...\"","time":"2026-03-08T18:43:50.095Z","status":"success"},{"id":46,"userId":"55563764","action":"Posted to x via Aura extension","detail":"bent over this balcony railing and i'm thinking about you","time":"8.3.2026, 23.13.09","status":"success"},{"id":47,"userId":"55563764","action":"Threads Post Published","detail":"who's brave enough to come and let me sit on their lap?","time":"2026-03-08T23:01:26.927Z","status":"success"},{"id":48,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Face huh, you're straight to the point, I like that...\"","time":"2026-03-08T23:22:43.887Z","status":"success"},{"id":49,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Hi, so are you in or out on the lap-sitting offer?...\"","time":"2026-03-08T23:24:07.473Z","status":"success"},{"id":50,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww thank you so much, you're making me blush! I think we could make it work, th...\"","time":"2026-03-08T23:26:38.132Z","status":"success"},{"id":51,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii, sweetheart! 🤗 ...\"","time":"2026-03-09T08:05:56.830Z","status":"success"},{"id":52,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"idk lol, just thought it'd be a cute thing to do 🤷‍♀️...\"","time":"2026-03-09T08:06:36.488Z","status":"success"},{"id":53,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aw, you're sweet! 😊 ...\"","time":"2026-03-09T08:07:24.495Z","status":"success"},{"id":54,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"aww, you're so sweet...\"","time":"2026-03-09T08:09:29.745Z","status":"success"},{"id":55,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"that's so sweet of you to offer...\"","time":"2026-03-09T08:10:33.063Z","status":"success"},{"id":56,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"❤️...\"","time":"2026-03-09T09:25:19.456Z","status":"success"},{"id":57,"userId":"55563764","action":"Threads Post Published","detail":"do you like my cardigan? or what's underneath it? 🤔","time":"2026-03-09T09:47:36.857Z","status":"success"},{"id":58,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"hii sweetie...\"","time":"2026-03-09T10:33:15.875Z","status":"success"},{"id":59,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Thanks, glad you like it!...\"","time":"2026-03-09T10:33:27.474Z","status":"success"},{"id":60,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"thanks, that's really nice of you...\"","time":"2026-03-09T10:33:42.561Z","status":"success"},{"id":61,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think I can guess which one you're really talking about 😉💕...\"","time":"2026-03-10T09:33:18.585Z","status":"success"},{"id":62,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Good morning beautiful, sleep well? 😊...\"","time":"2026-03-10T09:33:31.493Z","status":"success"},{"id":63,"userId":"55563764","action":"Threads Post Published","detail":"can you handle what's underneath this red?","time":"2026-03-10T22:21:31.045Z","status":"success"},{"id":64,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Oh really, we'll see about that 😏...\"","time":"2026-03-10T22:44:29.672Z","status":"success"},{"id":65,"userId":"55563764","action":"Posted to x via Aura extension","detail":"would you take me home from this street?","time":"10.3.2026, 23.53.56","status":"success"},{"id":66,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'd love to find out if you can keep up with what's underneath, sweetheart 😉😘...\"","time":"2026-03-11T07:55:50.924Z","status":"success"},{"id":67,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Bring it on, I can take it...\"","time":"2026-03-11T07:56:05.554Z","status":"success"},{"id":68,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"Aww, thanks for the love! 😊❤️...\"","time":"2026-03-11T07:56:15.305Z","status":"success"},{"id":69,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I think you're looking in all the right places, though 💋...\"","time":"2026-03-11T07:57:30.482Z","status":"success"},{"id":70,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"you're making me blush, but I think you'll like what's underneath even more 😘...\"","time":"2026-03-11T07:57:52.411Z","status":"success"},{"id":71,"userId":"55563764","action":"Threads Reply Sent","detail":"Replied to comment: \"I'm doing amazingly well now that I've heard from you, handsome...\"","time":"2026-03-11T07:58:08.157Z","status":"success"},{"id":72,"userId":"55563764","action":"Threads Post Published","detail":"would you take it off me if we were alone on this beach?","time":"2026-03-11T17:21:20.056Z","status":"success"},{"id":73,"userId":"55563764","action":"Posted to x via Aura extension","detail":"do u think this bodysuit is see through enough? 🤔","time":"12.3.2026, 00.12.21","status":"success"},{"id":74,"userId":"55563764","action":"Posted to x via Aura extension","detail":"who can handle a night in with me in this dress? 🌃","time":"13.3.2026, 00.00.09","status":"success"},{"id":75,"userId":"55563764","action":"Threads Post Published","detail":"who can handle a night in with me in this dress? 🌃","time":"2026-03-12T23:01:29.013Z","status":"success"}]
+9:43:52 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+9:43:52 AM [creator-monitor] X check: @skywalfu done
+9:43:54 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+9:43:54 AM [creator-monitor] X check: @buttercupcos2 done
+9:43:56 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+9:43:56 AM [creator-monitor] X check: @summerxiris done
+9:43:58 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+9:43:58 AM [creator-monitor] X check: @imnatking done
+9:44:00 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+9:44:00 AM [creator-monitor] X check: @sierraxraln done
+9:44:03 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+9:44:03 AM [creator-monitor] X check: @aishahsofey done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+9:44:05 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+9:44:05 AM [creator-monitor] X check: @abbyberner_ done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:44:07 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+9:44:07 AM [creator-monitor] X check: @imrubyreid done
+9:44:09 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+9:44:09 AM [creator-monitor] X check: @lushcatlyn done
+9:44:11 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+9:44:11 AM [creator-monitor] X check: @catlyncrespo done
+9:44:13 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+9:44:13 AM [creator-monitor] X check: @itskaslol done
+9:44:15 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+9:44:15 AM [creator-monitor] X check: @bhadbhabie done
+9:44:17 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+9:44:17 AM [creator-monitor] X check: @itshayleydavies done
+9:44:19 AM [creator-monitor] X batch done: checked 31 creators
+9:44:33 AM [creator-monitor] Checking 28 Threads + 23 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:45:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+9:46:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:46:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:47:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:48:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+9:48:18 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+9:48:18 AM [creator-monitor] X check: @jennalynnmeowri done
+9:48:20 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+9:48:20 AM [creator-monitor] X check: @meowri done
+9:48:23 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+9:48:23 AM [creator-monitor] X check: @laurenalexis_x done
+9:48:25 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+9:48:25 AM [creator-monitor] X check: @onlyannakopf done
+9:48:27 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+9:48:27 AM [creator-monitor] X check: @lydiarose0x done
+9:48:29 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+9:48:29 AM [creator-monitor] X check: @officialsariixo done
+9:48:31 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+9:48:31 AM [creator-monitor] X check: @lookitsvicky done
+9:48:33 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+9:48:33 AM [creator-monitor] X check: @hardinsenya done
+9:48:35 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+9:48:35 AM [creator-monitor] X check: @piperrockelle done
+9:48:37 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+9:48:37 AM [creator-monitor] X check: @sneesnaw done
+9:48:39 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+9:48:39 AM [creator-monitor] X check: @iggyazalea done
+9:48:41 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+9:48:41 AM [creator-monitor] X check: @breckiebaby done
+9:48:43 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+9:48:43 AM [creator-monitor] X check: @seylithhh done
+9:48:45 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+9:48:45 AM [creator-monitor] X check: @cocostarxo done
+9:48:47 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+9:48:47 AM [creator-monitor] X check: @msarielmarie done
+9:48:49 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+9:48:49 AM [creator-monitor] X check: @leah_larsh done
+9:48:51 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+9:48:51 AM [creator-monitor] X check: @corinnakopf done
+9:48:53 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+9:48:53 AM [creator-monitor] X check: @sophieraiin done
+9:48:55 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+9:48:55 AM [creator-monitor] X check: @lamegff done
+9:48:57 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+9:48:57 AM [creator-monitor] X check: @marsiebb done
+9:48:59 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+9:48:59 AM [creator-monitor] X check: @blodvyx done
+9:49:01 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+9:49:01 AM [creator-monitor] X check: @alinity done
+9:49:03 AM [creator-monitor] Checking 28 Threads + 15 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+9:49:04 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+9:49:04 AM [creator-monitor] X check: @bellaramatv done
+9:49:06 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+9:49:06 AM [creator-monitor] X check: @charllparkes done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:49:08 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+9:49:08 AM [creator-monitor] X check: @skywalfu done
+9:49:10 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+9:49:10 AM [creator-monitor] X check: @buttercupcos2 done
+9:49:12 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+9:49:12 AM [creator-monitor] X check: @summerxiris done
+9:49:14 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+9:49:14 AM [creator-monitor] X check: @imnatking done
+9:49:16 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+9:49:16 AM [creator-monitor] X check: @sierraxraln done
+9:49:18 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+9:49:18 AM [creator-monitor] X check: @aishahsofey done
+9:49:20 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+9:49:20 AM [creator-monitor] X check: @abbyberner_ done
+9:49:22 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+9:49:22 AM [creator-monitor] X check: @imrubyreid done
+9:49:24 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+9:49:24 AM [creator-monitor] X check: @lushcatlyn done
+9:49:26 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+9:49:26 AM [creator-monitor] X check: @catlyncrespo done
+9:49:28 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+9:49:28 AM [creator-monitor] X check: @itskaslol done
+9:49:30 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+9:49:30 AM [creator-monitor] X check: @bhadbhabie done
+9:49:32 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+9:49:32 AM [creator-monitor] X check: @itshayleydavies done
+9:49:34 AM [creator-monitor] X batch done: checked 37 creators
+9:49:48 AM [creator-monitor] Checking 0 Threads + 22 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:50:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:51:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+9:52:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:52:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:53:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+9:53:41 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+9:53:41 AM [creator-monitor] X check: @jennalynnmeowri done
+9:53:43 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+9:53:43 AM [creator-monitor] X check: @meowri done
+9:53:45 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+9:53:45 AM [creator-monitor] X check: @laurenalexis_x done
+9:53:47 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+9:53:47 AM [creator-monitor] X check: @onlyannakopf done
+9:53:49 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+9:53:49 AM [creator-monitor] X check: @lydiarose0x done
+9:53:51 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+9:53:51 AM [creator-monitor] X check: @officialsariixo done
+9:53:53 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+9:53:53 AM [creator-monitor] X check: @lookitsvicky done
+9:53:55 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+9:53:55 AM [creator-monitor] X check: @hardinsenya done
+9:53:57 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+9:53:57 AM [creator-monitor] X check: @piperrockelle done
+9:53:59 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+9:53:59 AM [creator-monitor] X check: @sneesnaw done
+9:54:01 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+9:54:01 AM [creator-monitor] X check: @iggyazalea done
+9:54:03 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+9:54:03 AM [creator-monitor] X check: @breckiebaby done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+9:54:05 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+9:54:05 AM [creator-monitor] X check: @seylithhh done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:54:07 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+9:54:07 AM [creator-monitor] X check: @cocostarxo done
+9:54:09 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+9:54:09 AM [creator-monitor] X check: @msarielmarie done
+9:54:12 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+9:54:12 AM [creator-monitor] X check: @leah_larsh done
+9:54:14 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+9:54:14 AM [creator-monitor] X check: @corinnakopf done
+9:54:16 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+9:54:16 AM [creator-monitor] X check: @sophieraiin done
+9:54:18 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+9:54:18 AM [creator-monitor] X check: @lamegff done
+9:54:18 AM [creator-monitor] Checking 0 Threads + 18 X creators
+9:54:20 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+9:54:20 AM [creator-monitor] X check: @marsiebb done
+9:54:22 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+9:54:22 AM [creator-monitor] X check: @blodvyx done
+9:54:24 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+9:54:24 AM [creator-monitor] X check: @alinity done
+9:54:26 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+9:54:26 AM [creator-monitor] X check: @bellaramatv done
+9:54:28 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+9:54:28 AM [creator-monitor] X check: @charllparkes done
+9:54:30 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+9:54:30 AM [creator-monitor] X check: @skywalfu done
+9:54:32 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+9:54:32 AM [creator-monitor] X check: @buttercupcos2 done
+9:54:34 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+9:54:34 AM [creator-monitor] X check: @summerxiris done
+9:54:36 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+9:54:36 AM [creator-monitor] X check: @imnatking done
+9:54:38 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+9:54:38 AM [creator-monitor] X check: @sierraxraln done
+9:54:40 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+9:54:40 AM [creator-monitor] X check: @aishahsofey done
+9:54:42 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+9:54:42 AM [creator-monitor] X check: @abbyberner_ done
+9:54:44 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+9:54:44 AM [creator-monitor] X check: @imrubyreid done
+9:54:46 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+9:54:46 AM [creator-monitor] X check: @lushcatlyn done
+9:54:48 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+9:54:48 AM [creator-monitor] X check: @catlyncrespo done
+9:54:50 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+9:54:50 AM [creator-monitor] X check: @itskaslol done
+9:54:53 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+9:54:53 AM [creator-monitor] X check: @bhadbhabie done
+9:54:55 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+9:54:55 AM [creator-monitor] X check: @itshayleydavies done
+9:54:57 AM [creator-monitor] X batch done: checked 37 creators
+9:55:03 AM [creator-monitor] Checking 28 Threads + 19 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:55:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:56:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:57:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+9:58:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:58:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+9:58:48 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+9:58:48 AM [creator-monitor] X check: @jennalynnmeowri done
+9:58:50 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+9:58:50 AM [creator-monitor] X check: @meowri done
+9:58:52 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+9:58:52 AM [creator-monitor] X check: @laurenalexis_x done
+9:58:55 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+9:58:55 AM [creator-monitor] X check: @onlyannakopf done
+9:58:57 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+9:58:57 AM [creator-monitor] X check: @lydiarose0x done
+9:58:59 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+9:58:59 AM [creator-monitor] X check: @officialsariixo done
+9:59:01 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+9:59:01 AM [creator-monitor] X check: @lookitsvicky done
+9:59:03 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+9:59:03 AM [creator-monitor] X check: @hardinsenya done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+9:59:05 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+9:59:05 AM [creator-monitor] X check: @piperrockelle done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+9:59:07 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+9:59:07 AM [creator-monitor] X check: @sneesnaw done
+9:59:09 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+9:59:09 AM [creator-monitor] X check: @iggyazalea done
+9:59:11 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+9:59:11 AM [creator-monitor] X check: @breckiebaby done
+9:59:13 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+9:59:13 AM [creator-monitor] X check: @seylithhh done
+9:59:15 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+9:59:15 AM [creator-monitor] X check: @cocostarxo done
+9:59:17 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+9:59:17 AM [creator-monitor] X check: @msarielmarie done
+9:59:19 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+9:59:19 AM [creator-monitor] X check: @leah_larsh done
+9:59:21 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+9:59:21 AM [creator-monitor] X check: @corinnakopf done
+9:59:23 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+9:59:23 AM [creator-monitor] X check: @sophieraiin done
+9:59:25 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+9:59:25 AM [creator-monitor] X check: @lamegff done
+9:59:27 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+9:59:27 AM [creator-monitor] X check: @marsiebb done
+9:59:29 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+9:59:29 AM [creator-monitor] X check: @blodvyx done
+9:59:31 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+9:59:31 AM [creator-monitor] X check: @alinity done
+9:59:33 AM [creator-monitor] Checking 28 Threads + 15 X creators
+9:59:33 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+9:59:33 AM [creator-monitor] X check: @bellaramatv done
+9:59:36 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+9:59:36 AM [creator-monitor] X check: @charllparkes done
+9:59:38 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+9:59:38 AM [creator-monitor] X check: @skywalfu done
+9:59:40 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+9:59:40 AM [creator-monitor] X check: @buttercupcos2 done
+9:59:42 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+9:59:42 AM [creator-monitor] X check: @summerxiris done
+9:59:44 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+9:59:44 AM [creator-monitor] X check: @imnatking done
+9:59:46 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+9:59:46 AM [creator-monitor] X check: @sierraxraln done
+9:59:48 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+9:59:48 AM [creator-monitor] X check: @aishahsofey done
+9:59:50 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+9:59:50 AM [creator-monitor] X check: @abbyberner_ done
+9:59:52 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+9:59:52 AM [creator-monitor] X check: @imrubyreid done
+9:59:54 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+9:59:54 AM [creator-monitor] X check: @lushcatlyn done
+9:59:56 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+9:59:56 AM [creator-monitor] X check: @catlyncrespo done
+9:59:58 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+9:59:58 AM [creator-monitor] X check: @itskaslol done
+10:00:00 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:00:00 AM [creator-monitor] X check: @bhadbhabie done
+10:00:02 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:00:02 AM [creator-monitor] X check: @itshayleydavies done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:00:04 AM [creator-monitor] X batch done: checked 37 creators
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:00:18 AM [creator-monitor] Checking 0 Threads + 22 X creators
+10:01:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:01:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:02:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:03:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:04:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:04:10 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+10:04:10 AM [creator-monitor] X check: @jennalynnmeowri done
+10:04:13 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+10:04:13 AM [creator-monitor] X check: @meowri done
+10:04:15 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+10:04:15 AM [creator-monitor] X check: @laurenalexis_x done
+10:04:17 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+10:04:17 AM [creator-monitor] X check: @onlyannakopf done
+10:04:19 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+10:04:19 AM [creator-monitor] X check: @lydiarose0x done
+10:04:21 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+10:04:21 AM [creator-monitor] X check: @officialsariixo done
+10:04:23 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+10:04:23 AM [creator-monitor] X check: @lookitsvicky done
+10:04:25 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+10:04:25 AM [creator-monitor] X check: @hardinsenya done
+10:04:27 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+10:04:27 AM [creator-monitor] X check: @piperrockelle done
+10:04:29 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+10:04:29 AM [creator-monitor] X check: @sneesnaw done
+10:04:31 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+10:04:31 AM [creator-monitor] X check: @iggyazalea done
+10:04:33 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+10:04:33 AM [creator-monitor] X check: @breckiebaby done
+10:04:35 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+10:04:35 AM [creator-monitor] X check: @seylithhh done
+10:04:37 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+10:04:37 AM [creator-monitor] X check: @cocostarxo done
+10:04:39 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+10:04:39 AM [creator-monitor] X check: @msarielmarie done
+10:04:41 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+10:04:41 AM [creator-monitor] X check: @leah_larsh done
+10:04:43 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+10:04:43 AM [creator-monitor] X check: @corinnakopf done
+10:04:45 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+10:04:45 AM [creator-monitor] X check: @sophieraiin done
+10:04:47 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+10:04:47 AM [creator-monitor] X check: @lamegff done
+10:04:48 AM [creator-monitor] Checking 0 Threads + 18 X creators
+10:04:49 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+10:04:49 AM [creator-monitor] X check: @marsiebb done
+10:04:51 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+10:04:51 AM [creator-monitor] X check: @blodvyx done
+10:04:54 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+10:04:54 AM [creator-monitor] X check: @alinity done
+10:04:56 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+10:04:56 AM [creator-monitor] X check: @bellaramatv done
+10:04:58 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+10:04:58 AM [creator-monitor] X check: @charllparkes done
+10:05:00 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+10:05:00 AM [creator-monitor] X check: @skywalfu done
+10:05:02 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+10:05:02 AM [creator-monitor] X check: @buttercupcos2 done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:05:04 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+10:05:04 AM [creator-monitor] X check: @summerxiris done
+10:05:06 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+10:05:06 AM [creator-monitor] X check: @imnatking done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:05:08 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+10:05:08 AM [creator-monitor] X check: @sierraxraln done
+10:05:10 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+10:05:10 AM [creator-monitor] X check: @aishahsofey done
+10:05:12 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+10:05:12 AM [creator-monitor] X check: @abbyberner_ done
+10:05:14 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+10:05:14 AM [creator-monitor] X check: @imrubyreid done
+10:05:16 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+10:05:16 AM [creator-monitor] X check: @lushcatlyn done
+10:05:18 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+10:05:18 AM [creator-monitor] X check: @catlyncrespo done
+10:05:20 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+10:05:20 AM [creator-monitor] X check: @itskaslol done
+10:05:22 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:05:22 AM [creator-monitor] X check: @bhadbhabie done
+10:05:24 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:05:24 AM [creator-monitor] X check: @itshayleydavies done
+10:05:26 AM [creator-monitor] X batch done: checked 37 creators
+10:05:33 AM [creator-monitor] Checking 28 Threads + 19 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:06:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:07:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:07:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:08:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:09:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:09:18 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+10:09:18 AM [creator-monitor] X check: @jennalynnmeowri done
+10:09:20 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+10:09:20 AM [creator-monitor] X check: @meowri done
+10:09:22 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+10:09:22 AM [creator-monitor] X check: @laurenalexis_x done
+10:09:25 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+10:09:25 AM [creator-monitor] X check: @onlyannakopf done
+10:09:27 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+10:09:27 AM [creator-monitor] X check: @lydiarose0x done
+10:09:29 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+10:09:29 AM [creator-monitor] X check: @officialsariixo done
+10:09:31 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+10:09:31 AM [creator-monitor] X check: @lookitsvicky done
+10:09:33 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+10:09:33 AM [creator-monitor] X check: @hardinsenya done
+10:09:35 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+10:09:35 AM [creator-monitor] X check: @piperrockelle done
+10:09:37 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+10:09:37 AM [creator-monitor] X check: @sneesnaw done
+10:09:39 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+10:09:39 AM [creator-monitor] X check: @iggyazalea done
+10:09:41 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+10:09:41 AM [creator-monitor] X check: @breckiebaby done
+10:09:43 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+10:09:43 AM [creator-monitor] X check: @seylithhh done
+10:09:45 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+10:09:45 AM [creator-monitor] X check: @cocostarxo done
+10:09:47 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+10:09:47 AM [creator-monitor] X check: @msarielmarie done
+10:09:49 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+10:09:49 AM [creator-monitor] X check: @leah_larsh done
+10:09:51 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+10:09:51 AM [creator-monitor] X check: @corinnakopf done
+10:09:53 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+10:09:53 AM [creator-monitor] X check: @sophieraiin done
+10:09:55 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+10:09:55 AM [creator-monitor] X check: @lamegff done
+10:09:57 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+10:09:57 AM [creator-monitor] X check: @marsiebb done
+10:09:59 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+10:09:59 AM [creator-monitor] X check: @blodvyx done
+10:10:01 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+10:10:01 AM [creator-monitor] X check: @alinity done
+10:10:03 AM [creator-monitor] Checking 28 Threads + 15 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+10:10:03 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+10:10:03 AM [creator-monitor] X check: @bellaramatv done
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:10:06 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+10:10:06 AM [creator-monitor] X check: @charllparkes done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:10:08 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+10:10:08 AM [creator-monitor] X check: @skywalfu done
+10:10:10 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+10:10:10 AM [creator-monitor] X check: @buttercupcos2 done
+10:10:12 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+10:10:12 AM [creator-monitor] X check: @summerxiris done
+10:10:14 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+10:10:14 AM [creator-monitor] X check: @imnatking done
+10:10:16 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+10:10:16 AM [creator-monitor] X check: @sierraxraln done
+10:10:18 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+10:10:18 AM [creator-monitor] X check: @aishahsofey done
+10:10:20 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+10:10:20 AM [creator-monitor] X check: @abbyberner_ done
+10:10:22 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+10:10:22 AM [creator-monitor] X check: @imrubyreid done
+10:10:24 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+10:10:24 AM [creator-monitor] X check: @lushcatlyn done
+10:10:26 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+10:10:26 AM [creator-monitor] X check: @catlyncrespo done
+10:10:28 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+10:10:28 AM [creator-monitor] X check: @itskaslol done
+10:10:30 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:10:30 AM [creator-monitor] X check: @bhadbhabie done
+10:10:32 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:10:32 AM [creator-monitor] X check: @itshayleydavies done
+10:10:34 AM [creator-monitor] X batch done: checked 37 creators
+10:10:48 AM [creator-monitor] Checking 0 Threads + 22 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:11:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:12:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:13:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:13:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:14:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+10:14:40 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+10:14:40 AM [creator-monitor] X check: @jennalynnmeowri done
+10:14:42 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+10:14:42 AM [creator-monitor] X check: @meowri done
+10:14:45 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+10:14:45 AM [creator-monitor] X check: @laurenalexis_x done
+10:14:47 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+10:14:47 AM [creator-monitor] X check: @onlyannakopf done
+10:14:49 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+10:14:49 AM [creator-monitor] X check: @lydiarose0x done
+10:14:51 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+10:14:51 AM [creator-monitor] X check: @officialsariixo done
+10:14:53 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+10:14:53 AM [creator-monitor] X check: @lookitsvicky done
+10:14:55 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+10:14:55 AM [creator-monitor] X check: @hardinsenya done
+10:14:57 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+10:14:57 AM [creator-monitor] X check: @piperrockelle done
+10:14:59 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+10:14:59 AM [creator-monitor] X check: @sneesnaw done
+10:15:01 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+10:15:01 AM [creator-monitor] X check: @iggyazalea done
+10:15:03 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+10:15:03 AM [creator-monitor] X check: @breckiebaby done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:15:05 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+10:15:05 AM [creator-monitor] X check: @seylithhh done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:15:07 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+10:15:07 AM [creator-monitor] X check: @cocostarxo done
+10:15:09 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+10:15:09 AM [creator-monitor] X check: @msarielmarie done
+10:15:11 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+10:15:11 AM [creator-monitor] X check: @leah_larsh done
+10:15:13 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+10:15:13 AM [creator-monitor] X check: @corinnakopf done
+10:15:15 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+10:15:15 AM [creator-monitor] X check: @sophieraiin done
+10:15:17 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+10:15:17 AM [creator-monitor] X check: @lamegff done
+10:15:18 AM [creator-monitor] Checking 0 Threads + 18 X creators
+10:15:19 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+10:15:19 AM [creator-monitor] X check: @marsiebb done
+10:15:21 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+10:15:21 AM [creator-monitor] X check: @blodvyx done
+10:15:23 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+10:15:23 AM [creator-monitor] X check: @alinity done
+10:15:26 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+10:15:26 AM [creator-monitor] X check: @bellaramatv done
+10:15:28 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+10:15:28 AM [creator-monitor] X check: @charllparkes done
+10:15:30 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+10:15:30 AM [creator-monitor] X check: @skywalfu done
+10:15:32 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+10:15:32 AM [creator-monitor] X check: @buttercupcos2 done
+10:15:34 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+10:15:34 AM [creator-monitor] X check: @summerxiris done
+10:15:36 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+10:15:36 AM [creator-monitor] X check: @imnatking done
+10:15:38 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+10:15:38 AM [creator-monitor] X check: @sierraxraln done
+10:15:40 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+10:15:40 AM [creator-monitor] X check: @aishahsofey done
+10:15:42 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+10:15:42 AM [creator-monitor] X check: @abbyberner_ done
+10:15:44 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+10:15:44 AM [creator-monitor] X check: @imrubyreid done
+10:15:46 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+10:15:46 AM [creator-monitor] X check: @lushcatlyn done
+10:15:48 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+10:15:48 AM [creator-monitor] X check: @catlyncrespo done
+10:15:50 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+10:15:50 AM [creator-monitor] X check: @itskaslol done
+10:15:52 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:15:52 AM [creator-monitor] X check: @bhadbhabie done
+10:15:54 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:15:54 AM [creator-monitor] X check: @itshayleydavies done
+10:15:56 AM [creator-monitor] X batch done: checked 37 creators
+10:16:03 AM [creator-monitor] Checking 28 Threads + 19 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:16:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:17:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:18:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:19:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:19:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:19:48 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+10:19:48 AM [creator-monitor] X check: @jennalynnmeowri done
+10:19:50 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+10:19:50 AM [creator-monitor] X check: @meowri done
+10:19:52 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+10:19:52 AM [creator-monitor] X check: @laurenalexis_x done
+10:19:55 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+10:19:55 AM [creator-monitor] X check: @onlyannakopf done
+10:19:57 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+10:19:57 AM [creator-monitor] X check: @lydiarose0x done
+10:19:59 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+10:19:59 AM [creator-monitor] X check: @officialsariixo done
+10:20:01 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+10:20:01 AM [creator-monitor] X check: @lookitsvicky done
+10:20:03 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+10:20:03 AM [creator-monitor] X check: @hardinsenya done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:20:05 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+10:20:05 AM [creator-monitor] X check: @piperrockelle done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:20:07 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+10:20:07 AM [creator-monitor] X check: @sneesnaw done
+10:20:09 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+10:20:09 AM [creator-monitor] X check: @iggyazalea done
+10:20:11 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+10:20:11 AM [creator-monitor] X check: @breckiebaby done
+10:20:13 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+10:20:13 AM [creator-monitor] X check: @seylithhh done
+10:20:15 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+10:20:15 AM [creator-monitor] X check: @cocostarxo done
+10:20:17 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+10:20:17 AM [creator-monitor] X check: @msarielmarie done
+10:20:19 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+10:20:19 AM [creator-monitor] X check: @leah_larsh done
+10:20:21 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+10:20:21 AM [creator-monitor] X check: @corinnakopf done
+10:20:23 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+10:20:23 AM [creator-monitor] X check: @sophieraiin done
+10:20:25 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+10:20:25 AM [creator-monitor] X check: @lamegff done
+10:20:27 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+10:20:27 AM [creator-monitor] X check: @marsiebb done
+10:20:29 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+10:20:29 AM [creator-monitor] X check: @blodvyx done
+10:20:31 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+10:20:31 AM [creator-monitor] X check: @alinity done
+10:20:33 AM [creator-monitor] Checking 28 Threads + 15 X creators
+10:20:33 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+10:20:33 AM [creator-monitor] X check: @bellaramatv done
+10:20:35 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+10:20:35 AM [creator-monitor] X check: @charllparkes done
+10:20:38 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+10:20:38 AM [creator-monitor] X check: @skywalfu done
+10:20:40 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+10:20:40 AM [creator-monitor] X check: @buttercupcos2 done
+10:20:42 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+10:20:42 AM [creator-monitor] X check: @summerxiris done
+10:20:44 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+10:20:44 AM [creator-monitor] X check: @imnatking done
+10:20:46 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+10:20:46 AM [creator-monitor] X check: @sierraxraln done
+10:20:48 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+10:20:48 AM [creator-monitor] X check: @aishahsofey done
+10:20:50 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+10:20:50 AM [creator-monitor] X check: @abbyberner_ done
+10:20:52 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+10:20:52 AM [creator-monitor] X check: @imrubyreid done
+10:20:54 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+10:20:54 AM [creator-monitor] X check: @lushcatlyn done
+10:20:56 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+10:20:56 AM [creator-monitor] X check: @catlyncrespo done
+10:20:58 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+10:20:58 AM [creator-monitor] X check: @itskaslol done
+10:21:00 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:21:00 AM [creator-monitor] X check: @bhadbhabie done
+10:21:02 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:21:02 AM [creator-monitor] X check: @itshayleydavies done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:21:04 AM [creator-monitor] X batch done: checked 37 creators
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:21:18 AM [creator-monitor] Checking 0 Threads + 22 X creators
+10:22:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:22:48 AM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:23:33 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:24:18 AM [creator-monitor] Checking 0 Threads + 37 X creators
+10:25:03 AM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:25:10 AM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+10:25:10 AM [creator-monitor] X check: @jennalynnmeowri done
+10:25:12 AM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+10:25:12 AM [creator-monitor] X check: @meowri done
+10:25:14 AM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+10:25:14 AM [creator-monitor] X check: @laurenalexis_x done
+10:25:16 AM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+10:25:16 AM [creator-monitor] X check: @onlyannakopf done
+10:25:19 AM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+10:25:19 AM [creator-monitor] X check: @lydiarose0x done
+10:25:21 AM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+10:25:21 AM [creator-monitor] X check: @officialsariixo done
+10:25:23 AM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+10:25:23 AM [creator-monitor] X check: @lookitsvicky done
+10:25:25 AM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+10:25:25 AM [creator-monitor] X check: @hardinsenya done
+10:25:27 AM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+10:25:27 AM [creator-monitor] X check: @piperrockelle done
+10:25:29 AM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+10:25:29 AM [creator-monitor] X check: @sneesnaw done
+10:25:31 AM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+10:25:31 AM [creator-monitor] X check: @iggyazalea done
+10:25:33 AM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+10:25:33 AM [creator-monitor] X check: @breckiebaby done
+10:25:35 AM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+10:25:35 AM [creator-monitor] X check: @seylithhh done
+10:25:37 AM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+10:25:37 AM [creator-monitor] X check: @cocostarxo done
+10:25:39 AM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+10:25:39 AM [creator-monitor] X check: @msarielmarie done
+10:25:41 AM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+10:25:41 AM [creator-monitor] X check: @leah_larsh done
+10:25:43 AM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+10:25:43 AM [creator-monitor] X check: @corinnakopf done
+10:25:45 AM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+10:25:45 AM [creator-monitor] X check: @sophieraiin done
+10:25:47 AM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+10:25:47 AM [creator-monitor] X check: @lamegff done
+10:25:48 AM [creator-monitor] Checking 0 Threads + 18 X creators
+10:25:49 AM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+10:25:49 AM [creator-monitor] X check: @marsiebb done
+10:25:51 AM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+10:25:51 AM [creator-monitor] X check: @blodvyx done
+10:25:53 AM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+10:25:53 AM [creator-monitor] X check: @alinity done
+10:25:55 AM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+10:25:55 AM [creator-monitor] X check: @bellaramatv done
+10:25:57 AM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+10:25:57 AM [creator-monitor] X check: @charllparkes done
+10:25:59 AM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+10:25:59 AM [creator-monitor] X check: @skywalfu done
+10:26:02 AM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+10:26:02 AM [creator-monitor] X check: @buttercupcos2 done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+10:26:04 AM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+10:26:04 AM [creator-monitor] X check: @summerxiris done
+10:26:06 AM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+10:26:06 AM [creator-monitor] X check: @imnatking done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+10:26:08 AM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+10:26:08 AM [creator-monitor] X check: @sierraxraln done
+10:26:10 AM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+10:26:10 AM [creator-monitor] X check: @aishahsofey done
+10:26:12 AM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+10:26:12 AM [creator-monitor] X check: @abbyberner_ done
+10:26:14 AM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+10:26:14 AM [creator-monitor] X check: @imrubyreid done
+10:26:16 AM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+10:26:16 AM [creator-monitor] X check: @lushcatlyn done
+10:26:18 AM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+10:26:18 AM [creator-monitor] X check: @catlyncrespo done
+10:26:20 AM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+10:26:20 AM [creator-monitor] X check: @itskaslol done
+10:26:22 AM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+10:26:22 AM [creator-monitor] X check: @bhadbhabie done
+10:26:24 AM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+10:26:24 AM [creator-monitor] X check: @itshayleydavies done
+10:26:26 AM [creator-monitor] X batch done: checked 37 creators

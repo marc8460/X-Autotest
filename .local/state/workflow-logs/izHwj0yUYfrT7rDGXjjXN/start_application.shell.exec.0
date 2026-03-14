@@ -1,0 +1,306 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K7:52:10 PM [creator-monitor] Creator monitor started (polling every 45s)
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+7:52:11 PM [express] serving on port 5000
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:52:15 PM [creator-monitor] Checking 28 Threads + 37 X creators
+7:52:22 PM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+7:52:22 PM [creator-monitor] X check: @jennalynnmeowri done
+7:52:24 PM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+7:52:24 PM [creator-monitor] X check: @meowri done
+7:52:26 PM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+7:52:26 PM [creator-monitor] X check: @laurenalexis_x done
+7:52:28 PM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+7:52:28 PM [creator-monitor] X check: @onlyannakopf done
+7:52:30 PM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+7:52:30 PM [creator-monitor] X check: @lydiarose0x done
+7:52:33 PM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+7:52:33 PM [creator-monitor] X check: @officialsariixo done
+7:52:35 PM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+7:52:35 PM [creator-monitor] X check: @lookitsvicky done
+7:52:37 PM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+7:52:37 PM [creator-monitor] X check: @hardinsenya done
+7:52:39 PM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+7:52:39 PM [creator-monitor] X check: @piperrockelle done
+7:52:41 PM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+7:52:41 PM [creator-monitor] X check: @sneesnaw done
+7:52:43 PM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+7:52:43 PM [creator-monitor] X check: @iggyazalea done
+7:52:45 PM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+7:52:45 PM [creator-monitor] X check: @breckiebaby done
+7:52:47 PM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+7:52:47 PM [creator-monitor] X check: @seylithhh done
+7:52:49 PM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+7:52:49 PM [creator-monitor] X check: @cocostarxo done
+7:52:51 PM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+7:52:51 PM [creator-monitor] X check: @msarielmarie done
+7:52:53 PM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+7:52:53 PM [creator-monitor] X check: @leah_larsh done
+7:52:55 PM [creator-monitor] Checking 0 Threads + 21 X creators
+7:52:55 PM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+7:52:55 PM [creator-monitor] X check: @corinnakopf done
+7:52:57 PM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+7:52:57 PM [creator-monitor] X check: @sophieraiin done
+7:52:59 PM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+7:52:59 PM [creator-monitor] X check: @lamegff done
+7:53:01 PM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+7:53:01 PM [creator-monitor] X check: @marsiebb done
+7:53:03 PM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+7:53:03 PM [creator-monitor] X check: @blodvyx done
+7:53:05 PM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+7:53:05 PM [creator-monitor] X check: @alinity done
+7:53:08 PM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+7:53:08 PM [creator-monitor] X check: @bellaramatv done
+7:53:10 PM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+7:53:10 PM [creator-monitor] X check: @charllparkes done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+7:53:12 PM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+7:53:12 PM [creator-monitor] X check: @skywalfu done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:53:14 PM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+7:53:14 PM [creator-monitor] X check: @buttercupcos2 done
+7:53:16 PM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+7:53:16 PM [creator-monitor] X check: @summerxiris done
+7:53:18 PM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+7:53:18 PM [creator-monitor] X check: @imnatking done
+7:53:20 PM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+7:53:20 PM [creator-monitor] X check: @sierraxraln done
+7:53:22 PM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+7:53:22 PM [creator-monitor] X check: @aishahsofey done
+7:53:24 PM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+7:53:24 PM [creator-monitor] X check: @abbyberner_ done
+7:53:26 PM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+7:53:26 PM [creator-monitor] X check: @imrubyreid done
+7:53:28 PM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+7:53:28 PM [creator-monitor] X check: @lushcatlyn done
+7:53:30 PM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+7:53:30 PM [creator-monitor] X check: @catlyncrespo done
+7:53:32 PM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+7:53:32 PM [creator-monitor] X check: @itskaslol done
+7:53:34 PM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+7:53:34 PM [creator-monitor] X check: @bhadbhabie done
+7:53:36 PM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+7:53:36 PM [creator-monitor] X check: @itshayleydavies done
+7:53:38 PM [creator-monitor] X batch done: checked 37 creators
+7:53:40 PM [creator-monitor] Checking 28 Threads + 16 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:54:25 PM [creator-monitor] Checking 0 Threads + 37 X creators
+7:55:10 PM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:55:55 PM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:56:40 PM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:57:25 PM [creator-monitor] Checking 0 Threads + 37 X creators
+7:57:25 PM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+7:57:25 PM [creator-monitor] X check: @jennalynnmeowri done
+7:57:27 PM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+7:57:27 PM [creator-monitor] X check: @meowri done
+7:57:29 PM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+7:57:29 PM [creator-monitor] X check: @laurenalexis_x done
+7:57:31 PM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+7:57:31 PM [creator-monitor] X check: @onlyannakopf done
+7:57:33 PM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+7:57:33 PM [creator-monitor] X check: @lydiarose0x done
+7:57:35 PM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+7:57:35 PM [creator-monitor] X check: @officialsariixo done
+7:57:37 PM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+7:57:37 PM [creator-monitor] X check: @lookitsvicky done
+7:57:39 PM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+7:57:39 PM [creator-monitor] X check: @hardinsenya done
+7:57:41 PM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+7:57:41 PM [creator-monitor] X check: @piperrockelle done
+7:57:43 PM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+7:57:43 PM [creator-monitor] X check: @sneesnaw done
+7:57:45 PM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+7:57:45 PM [creator-monitor] X check: @iggyazalea done
+7:57:47 PM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+7:57:47 PM [creator-monitor] X check: @breckiebaby done
+7:57:49 PM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+7:57:49 PM [creator-monitor] X check: @seylithhh done
+7:57:51 PM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+7:57:52 PM [creator-monitor] X check: @cocostarxo done
+7:57:54 PM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+7:57:54 PM [creator-monitor] X check: @msarielmarie done
+7:57:56 PM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+7:57:56 PM [creator-monitor] X check: @leah_larsh done
+7:57:58 PM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+7:57:58 PM [creator-monitor] X check: @corinnakopf done
+7:58:00 PM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+7:58:00 PM [creator-monitor] X check: @sophieraiin done
+7:58:02 PM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+7:58:02 PM [creator-monitor] X check: @lamegff done
+7:58:04 PM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+7:58:04 PM [creator-monitor] X check: @marsiebb done
+7:58:06 PM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+7:58:06 PM [creator-monitor] X check: @blodvyx done
+7:58:08 PM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+7:58:08 PM [creator-monitor] X check: @alinity done
+7:58:10 PM [creator-monitor] Checking 28 Threads + 15 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+7:58:10 PM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+7:58:10 PM [creator-monitor] X check: @bellaramatv done
+7:58:12 PM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+7:58:12 PM [creator-monitor] X check: @charllparkes done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:58:14 PM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+7:58:14 PM [creator-monitor] X check: @skywalfu done
+7:58:16 PM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+7:58:16 PM [creator-monitor] X check: @buttercupcos2 done
+7:58:18 PM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+7:58:18 PM [creator-monitor] X check: @summerxiris done
+7:58:20 PM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+7:58:20 PM [creator-monitor] X check: @imnatking done
+7:58:22 PM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+7:58:22 PM [creator-monitor] X check: @sierraxraln done
+7:58:24 PM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+7:58:24 PM [creator-monitor] X check: @aishahsofey done
+7:58:26 PM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+7:58:26 PM [creator-monitor] X check: @abbyberner_ done
+7:58:29 PM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+7:58:29 PM [creator-monitor] X check: @imrubyreid done
+7:58:31 PM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+7:58:31 PM [creator-monitor] X check: @lushcatlyn done
+7:58:33 PM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+7:58:33 PM [creator-monitor] X check: @catlyncrespo done
+7:58:35 PM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+7:58:35 PM [creator-monitor] X check: @itskaslol done
+7:58:37 PM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+7:58:37 PM [creator-monitor] X check: @bhadbhabie done
+7:58:39 PM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+7:58:39 PM [creator-monitor] X check: @itshayleydavies done
+7:58:41 PM [creator-monitor] X batch done: checked 37 creators
+7:58:55 PM [creator-monitor] Checking 0 Threads + 22 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+7:59:40 PM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:00:25 PM [creator-monitor] Checking 0 Threads + 37 X creators
+8:01:10 PM [creator-monitor] Checking 28 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:01:55 PM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:02:40 PM [creator-monitor] Checking 28 Threads + 37 X creators
+8:02:47 PM [creator-monitor] Twitter fetch error for @jennalynnmeowri: Request failed with code 403
+8:02:47 PM [creator-monitor] X check: @jennalynnmeowri done
+8:02:49 PM [creator-monitor] Twitter fetch error for @meowri: Request failed with code 403
+8:02:49 PM [creator-monitor] X check: @meowri done
+8:02:51 PM [creator-monitor] Twitter fetch error for @laurenalexis_x: Request failed with code 403
+8:02:51 PM [creator-monitor] X check: @laurenalexis_x done
+8:02:53 PM [creator-monitor] Twitter fetch error for @onlyannakopf: Request failed with code 403
+8:02:53 PM [creator-monitor] X check: @onlyannakopf done
+8:02:55 PM [creator-monitor] Twitter fetch error for @lydiarose0x: Request failed with code 403
+8:02:55 PM [creator-monitor] X check: @lydiarose0x done
+8:02:57 PM [creator-monitor] Twitter fetch error for @officialsariixo: Request failed with code 403
+8:02:57 PM [creator-monitor] X check: @officialsariixo done
+8:03:00 PM [creator-monitor] Twitter fetch error for @lookitsvicky: Request failed with code 403
+8:03:00 PM [creator-monitor] X check: @lookitsvicky done
+8:03:02 PM [creator-monitor] Twitter fetch error for @hardinsenya: Request failed with code 403
+8:03:02 PM [creator-monitor] X check: @hardinsenya done
+8:03:04 PM [creator-monitor] Twitter fetch error for @piperrockelle: Request failed with code 403
+8:03:04 PM [creator-monitor] X check: @piperrockelle done
+8:03:06 PM [creator-monitor] Twitter fetch error for @sneesnaw: Request failed with code 403
+8:03:06 PM [creator-monitor] X check: @sneesnaw done
+8:03:08 PM [creator-monitor] Twitter fetch error for @iggyazalea: Request failed with code 403
+8:03:08 PM [creator-monitor] X check: @iggyazalea done
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+8:03:10 PM [creator-monitor] Twitter fetch error for @breckiebaby: Request failed with code 403
+8:03:10 PM [creator-monitor] X check: @breckiebaby done
+8:03:12 PM [creator-monitor] Twitter fetch error for @seylithhh: Request failed with code 403
+8:03:12 PM [creator-monitor] X check: @seylithhh done
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:03:14 PM [creator-monitor] Twitter fetch error for @cocostarxo: Request failed with code 403
+8:03:14 PM [creator-monitor] X check: @cocostarxo done
+8:03:16 PM [creator-monitor] Twitter fetch error for @msarielmarie: Request failed with code 403
+8:03:16 PM [creator-monitor] X check: @msarielmarie done
+8:03:18 PM [creator-monitor] Twitter fetch error for @leah_larsh: Request failed with code 403
+8:03:18 PM [creator-monitor] X check: @leah_larsh done
+8:03:20 PM [creator-monitor] Twitter fetch error for @corinnakopf: Request failed with code 403
+8:03:20 PM [creator-monitor] X check: @corinnakopf done
+8:03:22 PM [creator-monitor] Twitter fetch error for @sophieraiin: Request failed with code 403
+8:03:22 PM [creator-monitor] X check: @sophieraiin done
+8:03:24 PM [creator-monitor] Twitter fetch error for @lamegff: Request failed with code 403
+8:03:24 PM [creator-monitor] X check: @lamegff done
+8:03:25 PM [creator-monitor] Checking 0 Threads + 18 X creators
+8:03:26 PM [creator-monitor] Twitter fetch error for @marsiebb: Request failed with code 403
+8:03:26 PM [creator-monitor] X check: @marsiebb done
+8:03:29 PM [creator-monitor] Twitter fetch error for @blodvyx: Request failed with code 403
+8:03:29 PM [creator-monitor] X check: @blodvyx done
+8:03:31 PM [creator-monitor] Twitter fetch error for @alinity: Request failed with code 403
+8:03:31 PM [creator-monitor] X check: @alinity done
+8:03:33 PM [creator-monitor] Twitter fetch error for @bellaramatv: Request failed with code 403
+8:03:33 PM [creator-monitor] X check: @bellaramatv done
+8:03:35 PM [creator-monitor] Twitter fetch error for @charllparkes: Request failed with code 403
+8:03:35 PM [creator-monitor] X check: @charllparkes done
+8:03:37 PM [creator-monitor] Twitter fetch error for @skywalfu: Request failed with code 403
+8:03:37 PM [creator-monitor] X check: @skywalfu done
+8:03:39 PM [creator-monitor] Twitter fetch error for @buttercupcos2: Request failed with code 403
+8:03:39 PM [creator-monitor] X check: @buttercupcos2 done
+8:03:41 PM [creator-monitor] Twitter fetch error for @summerxiris: Request failed with code 403
+8:03:41 PM [creator-monitor] X check: @summerxiris done
+8:03:43 PM [creator-monitor] Twitter fetch error for @imnatking: Request failed with code 403
+8:03:43 PM [creator-monitor] X check: @imnatking done
+8:03:45 PM [creator-monitor] Twitter fetch error for @sierraxraln: Request failed with code 403
+8:03:45 PM [creator-monitor] X check: @sierraxraln done
+8:03:47 PM [creator-monitor] Twitter fetch error for @aishahsofey: Request failed with code 403
+8:03:47 PM [creator-monitor] X check: @aishahsofey done
+8:03:49 PM [creator-monitor] Twitter fetch error for @abbyberner_: Request failed with code 403
+8:03:49 PM [creator-monitor] X check: @abbyberner_ done
+8:03:51 PM [creator-monitor] Twitter fetch error for @imrubyreid: Request failed with code 403
+8:03:51 PM [creator-monitor] X check: @imrubyreid done
+8:03:53 PM [creator-monitor] Twitter fetch error for @lushcatlyn: Request failed with code 403
+8:03:53 PM [creator-monitor] X check: @lushcatlyn done
+8:03:55 PM [creator-monitor] Twitter fetch error for @catlyncrespo: Request failed with code 403
+8:03:55 PM [creator-monitor] X check: @catlyncrespo done
+8:03:57 PM [creator-monitor] Twitter fetch error for @itskaslol: Request failed with code 403
+8:03:57 PM [creator-monitor] X check: @itskaslol done
+8:04:00 PM [creator-monitor] Twitter fetch error for @bhadbhabie: Request failed with code 403
+8:04:00 PM [creator-monitor] X check: @bhadbhabie done
+8:04:02 PM [creator-monitor] Twitter fetch error for @itshayleydavies: Request failed with code 403
+8:04:02 PM [creator-monitor] X check: @itshayleydavies done
+8:04:04 PM [creator-monitor] X batch done: checked 37 creators
+8:04:10 PM [creator-monitor] Checking 28 Threads + 19 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:04:55 PM [creator-monitor] Checking 0 Threads + 37 X creators
+[EngagementPoller] fetchCommentThreads error: Request failed with code 403
+[EngagementPoller] tweet metrics delta error: Request failed with code 403
+[EngagementPoller] snapshotMetrics error: Request failed with code 403
+[EngagementPoller] Threads poll error: Tried accessing nonexisting field (follower_count)
+8:05:40 PM [creator-monitor] Checking 28 Threads + 37 X creators
